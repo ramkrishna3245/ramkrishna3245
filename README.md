@@ -21,7 +21,7 @@
 <br/>
 
 <!-- ===== STREAK ===== -->
-<img src="https://streak-stats.demolab.com?user=ramkrishna3245&hide_border=true&background=0F0E17&ring=EDC9F5&fire=CDB4F8&currStreakNum=C2E5F0&sideNums=F5F0EC&currStreakLabel=EDC9F5&sideLabels=9A93B8&dates=9A93B8" width="60%" alt="streak stats" />
+<img src="https://streak-stats.demolab.com?user=ramkrishna3245&hide_border=true&background=0F0E17&ring=EDC9F5&fire=CDB4F8&currStreakNum=C2E5F0&sideNums=F5F0EC&currStreakLabel=EDC9F5&sideLabels=9A93B8&dates=9A93B8&v=3" width="60%" alt="streak stats" />
 
 <br/>
 
@@ -46,10 +46,10 @@
 <details>
   <summary><b>&#128640; what I'm beaming</b></summary>
   <br/>
-  <p align="left"><code>→ <a href="https://github.com/ramkrishna3245/TokenRouter">TokenRouter</a></code> — routing tokens before they waste themselves</p>
-  <p align="left"><code>→ <a href="https://github.com/ramkrishna3245/vision-agent">vision-agent</a></code> — teaching machines to see</p>
-  <p align="left"><code>→ <a href="https://github.com/ramkrishna3245/shellchat">shellchat</a></code> — chatting with your terminal like it owes you money</p>
-  <p align="left"><code>→ <a href="https://github.com/ramkrishna3245/Perbrain">Perbrain</a></code> — a brain, but for a person (me)</p>
+  <p align="left"><code>â <a href="https://github.com/ramkrishna3245/TokenRouter">TokenRouter</a></code> â routing tokens before they waste themselves</p>
+  <p align="left"><code>â <a href="https://github.com/ramkrishna3245/vision-agent">vision-agent</a></code> â teaching machines to see</p>
+  <p align="left"><code>â <a href="https://github.com/ramkrishna3245/shellchat">shellchat</a></code> â chatting with your terminal like it owes you money</p>
+  <p align="left"><code>â <a href="https://github.com/ramkrishna3245/Perbrain">Perbrain</a></code> â a brain, but for a person (me)</p>
   <br/>
 </details>
 
@@ -71,4 +71,4 @@
 <!-- ===== FOOTER WAVE ===== -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5F0EC,30:EDC9F5,60:CDB4F8,100:C2E5F0&height=120&section=footer" width="100%" alt="footer wave" />
 
-</div>
+</div> 
