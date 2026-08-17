@@ -20,15 +20,6 @@
 
 <br/>
 
-<!-- ===== STATS ROW ===== -->
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=ramkrishna3245&show_icons=true&hide_rank=true&count_private=true&title_color=EDC9F5&text_color=C2E5F0&icon_color=CDB4F8&border_color=3A3450&bg_color=0F0E17&hide_border=true&card_width=430" height="180" alt="github stats" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramkrishna3245&layout=compact&langs_count=8&title_color=EDC9F5&text_color=C2E5F0&border_color=3A3450&bg_color=0F0E17&hide_border=true&card_width=340" height="180" alt="top languages" />
-</p>
-
-<br/>
-
 <!-- ===== STREAK ===== -->
 <img src="https://streak-stats.demolab.com?user=ramkrishna3245&hide_border=true&background=0F0E17&ring=EDC9F5&fire=CDB4F8&currStreakNum=C2E5F0&sideNums=F5F0EC&currStreakLabel=EDC9F5&sideLabels=9A93B8&dates=9A93B8" width="60%" alt="streak stats" />
 
